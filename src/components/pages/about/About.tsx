@@ -43,21 +43,21 @@ export const About = () => {
                             <p className={s.text}>
                                 I will be glad to be a part of your team.
                             </p>
-                            <div className={s.photo}>
-                                <a href="https://www.linkedin.com/in/liubou-ramashka-9b703519a/">
-                                    <img src={LinkedIn} alt="Linked In" className={s.photoItem} />
+                            <div className={s.contact}>
+                                <a className={s.contactLink} href="https://www.linkedin.com/in/liubou-ramashka-9b703519a/" target='_blank'>
+                                    <img src={LinkedIn} alt="Linked In" className={s.contactItem} />
                                 </a>
-                                <a href="https://github.com/Ramashka-Luba">
-                                    <img src={Git} alt="Git" className={s.photoItem} />
+                                <a className={s.contactLink} href="https://github.com/Ramashka-Luba" target='_blank'>
+                                    <img src={Git} alt="Git" className={s.contactItem} />
                                 </a>
-                                <a href="https://t.me/Ramashka_Luba">
-                                    <img src={Telegram} alt="Telegram" className={s.photoItem} />
+                                <a className={s.contactLink} href="https://t.me/Ramashka_Luba" target='_blank'>
+                                    <img src={Telegram} alt="Telegram" className={s.contactItem} />
                                 </a>
-                                <a href="mailto:lromashko911@gmail.com">
-                                    <img src={Email} alt="Email" className={s.photoItem} />
+                                <a className={s.contactLink} href="mailto:lromashko911@gmail.com" target='_blank'>
+                                    <img src={Email} alt="Email" className={s.contactItem} />
                                 </a>
-                                <a href="https://www.instagram.com/ramashka_luba/">
-                                    <img src={Instagram} alt="Instagram" className={s.photoItem} />
+                                <a className={s.contactLink} href="https://www.instagram.com/ramashka_luba/" target='_blank'>
+                                    <img src={Instagram} alt="Instagram" className={s.contactItem} />
                                 </a>
                             </div>
                         </div>
