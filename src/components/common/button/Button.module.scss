@@ -1,0 +1,103 @@
+@use "../../../scss/abstracts/elements" as *;
+@use "../../../scss/abstracts/mixins" as *;
+@use "../../../scss/abstracts/variables" as *;
+
+.button {
+    max-width: 315px;
+    width: 100%;
+    height: 70px;
+    background-color: $backgroundColor;
+    color: $tertiaryColor;
+    @include text (26px, 500, 39px);
+    cursor: pointer;
+
+    z-index: 1;
+    position: relative;
+    // MD на width
+    @media screen and (max-width: 1170px)  { 
+        width: 250px;
+        height: 55px;
+        @include text (20px, 500, 20px);
+    }
+    @media screen and (max-width: 750px)  { 
+        width: 180px;
+        height: 50px;
+        @include text (17px, 500, 17px);
+    }
+
+}
+.span {}
+
+.button::before {
+    content: "";
+    width: 15px;
+    height: 15px;
+    background-color: $secondaryColor;
+
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    mix-blend-mode: hue;
+
+    transition: 500ms ease;
+}
+
+.button::after{
+    content: "";
+    width: 15px;
+    height: 15px;
+    background-color: $tertiaryColor;
+
+    position: absolute;
+    top: -2px;
+    right: -2px;
+    mix-blend-mode: hue;
+
+    transition: 500ms ease;
+}
+
+.span::before {
+    content: "";
+    width: 15px;
+    height: 15px;
+    background-color: $tertiaryColor;
+
+    position: absolute;
+    bottom: -2px;
+    left: -2px;
+    mix-blend-mode: hue;
+
+    transition: 500ms ease;
+}
+
+.span::after{
+    content: "";
+    width: 15px;
+    height: 15px;
+    background-color: $secondaryColor;
+
+    position: absolute;
+    bottom: -2px;
+    right: -2px;
+    mix-blend-mode: hue;
+
+    transition: 500ms ease;
+}
+
+.button:hover::before,
+.button:hover::after,
+.button:hover span::before,
+.button:hover span::after 
+{
+    width: 152px;
+    height: 30px;
+    // MD на width
+    @media screen and (max-width: 1170px)  { 
+        width: 122px;
+        height: 25px;
+    }
+    @media screen and (max-width: 750px)  { 
+        width: 85px;
+        height: 20px;
+    }
+}

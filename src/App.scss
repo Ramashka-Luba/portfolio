@@ -1,0 +1,16 @@
+/*-base- Подключаем скаченные шрифты -*/
+@use "./scss/base/fonts";
+
+/*-variable-*/
+@use "./scss/abstracts/variables" as *;
+
+/*-mixins-*/
+@use "./scss/abstracts/mixins" as *;
+
+/*-elements-*/
+@use "./scss/abstracts/elements" as *;
+
+.App {
+    background-color: $backgroundColor;
+    min-height: 100vh;
+}

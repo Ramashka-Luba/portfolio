@@ -1,0 +1,90 @@
+@use "../../../scss/abstracts/elements" as *;
+@use "../../../scss/abstracts/mixins" as *;
+@use "../../../scss/abstracts/variables" as *;
+
+.menu {
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    top:  0;
+    left: 0;
+    z-index: 99;
+
+    transform: translateX(-130%);
+    transition: all 0.7s;
+}
+.menu.menuActive  {
+    transform: translateX(0);
+    transition: all 0.4s;
+
+}
+.blur {
+    width: 100vw;
+    height: 100vh;
+    backdrop-filter: blur(2px); 
+    position: absolute;
+    left: 30%;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+
+    .menuActive & {
+        opacity: 1;
+        transition-delay: 0.2s;
+
+    }
+}
+.menuContent {
+    width: 30%;
+    height: 100%;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: all 0.4s;
+}
+
+.link{
+    color:white;
+    text-decoration: none;
+    @include text(25px, 600, 50px);
+    position: relative;
+    width: 100%;
+        &::before {
+        content:'';
+        position: absolute;
+        left: 0;
+        width: 0;
+        height: 42px;
+        background: rgba(255,255,255,0.3);
+        border-radius: 5px;
+        transition: all 0.5s ease;
+        }
+}
+.link:hover::before {
+    width: 100%;
+}
+ul {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+ul li {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+    width: 100%;
+}
+ul:first-child {
+    margin-top: 100px;
+}
+
+@media screen and (max-width : 768px) {
+    .menuContent {
+        width: 100%;
+    }
+    .blur {
+        backdrop-filter: none;
+    }
+}

@@ -1,0 +1,29 @@
+@use "../../../scss/abstracts/elements" as *;
+@use "../../../scss/abstracts/mixins" as *;
+@use "../../../scss/abstracts/variables" as *;
+
+.serviceItem {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 380px;
+    width: 100%;
+    .icon {
+        margin-bottom: 45px;
+        width: 95px;
+        height: 90px;
+        @media screen and (max-width: 900px){ 
+            margin-bottom: 25px;
+            width: 75px;
+            height: 70px;
+        }
+        @media screen and (max-width: 500px){ 
+            width: 60px;
+            height: 55px;
+        }
+    }
+    .text {
+        @include text(16px, 400, 30px)
+    }
+}
