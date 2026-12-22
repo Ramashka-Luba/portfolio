@@ -52,7 +52,7 @@ export const ServiceItem = () => {
                     {opacity: 1, translate: "0 0"},
 
                 ]}
-                style={{display: 'flex', gap: '30px', alignItems: 'start'}}
+                style={{display: 'flex', gap: '30px', alignItems: 'start', justifyContent: 'space-between'}}
             >
                 {services.map(service => (
                     <div className={s.serviceItem}>

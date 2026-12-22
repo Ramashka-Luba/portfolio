@@ -6,10 +6,9 @@
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
 
   .blockTop {
-    height: 67vh;
+    min-height: 67vh;
     padding: 50px 70px;
     display: flex;
     justify-content: center;
@@ -23,7 +22,6 @@
     }
 
     .wrapper {
-      max-width: 1740px;
       width: 100%;
 
       .title {
@@ -40,7 +38,7 @@
   }
 
   .blockBotton {
-    height: 33vh;
+    min-height: 33vh;
     padding: 50px 70px;
     background-color: $primaryColor;
     display: flex;
