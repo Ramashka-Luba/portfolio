@@ -1,0 +1,85 @@
+@use "../../../scss/abstracts/elements" as *;
+@use "../../../scss/abstracts/mixins" as *;
+@use "../../../scss/abstracts/variables" as *;
+
+.about {
+    min-height: 100vh;
+    width: 100vw;
+    .wrapper {
+        display: flex;
+        // MD на width
+        @media screen and (max-width: 1170px){ 
+            flex-direction: column;
+        }
+        .leftBlog {
+            width: 50.5%;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 50px 70px;
+            @media screen and (max-width: 1500px){ 
+                padding: 50px;
+            }
+            @media screen and (max-width: 1170px){ 
+                width: 100%;
+                min-height: auto;
+            }
+            .contentLeftBlog {
+                max-width: 850px;
+                width: 100%;
+                margin-bottom: 44px;
+                @media screen and (max-width: 1170px){ 
+                    margin-bottom: 0;
+                    max-width: 800px;
+                    width: 100%;
+                }
+                .titleH3 {
+                    margin: 24px 0 40px;
+                    @media screen and (max-width: 1170px){ 
+                        margin: 14px 0 20px;
+                    }
+                }
+                .line {
+                    width: 100px;
+                    height: 3px;
+                    margin-bottom: 40px;
+                    @media screen and (max-width: 1170px){ 
+                        margin-bottom: 0;
+                    }
+                }
+                .text {
+                    margin-top: 30px;
+                    @include text (16px, 400, 30px);
+                    @media screen and (max-width: 1170px){ 
+                        margin-top: 20px;
+                    }
+                }
+
+            }
+        }
+        .rightBlog {
+            width: 49.5%;
+            background-color: $primaryColor;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 50px 70px;
+            @media screen and (max-width: 1500px){ 
+                padding: 50px;
+            }
+            @media screen and (max-width: 1170px){ 
+                width: 100%;
+            }
+            .contentRightBlog {
+                max-width: 620px;
+                width: 100%;
+                margin-inline: auto;
+                @media screen and (max-width: 1170px){ 
+                    max-width: 800px;
+                    width: 100%;
+                }
+            }      
+        }
+    }
+}

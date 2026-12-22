@@ -1,0 +1,45 @@
+@use "../../../scss/abstracts/elements" as *;
+@use "../../../scss/abstracts/mixins" as *;
+@use "../../../scss/abstracts/variables" as *;
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 20px;
+    @media screen and (max-width: 900px){
+        gap: 15px;
+    }
+}
+
+.progress {
+    @media screen and (max-width: 1170px){ 
+        margin-bottom: 13px;
+    }
+    .wrapper {
+        display: flex;
+        justify-content: space-between;
+        align-items: end;
+    }
+    .name {
+        @include text(24px, 500, 36px);
+        @media screen and (max-width: 1170px){ 
+            @include text(18px, 500, 25px);
+        }
+        max-width: 450px;
+        display: inline-block;
+    }
+    .value {
+        @include text(24px, 500, 36px);
+        float: right;
+        @media screen and (max-width: 1170px){ 
+            @include text(18px, 500, 25px);
+        }
+    }
+    .skills {
+        height: 10px;
+        background-color: $tertiaryColor;
+        border-radius: 4px;
+        margin-top: 5px;
+    }
+}

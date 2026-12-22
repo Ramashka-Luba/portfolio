@@ -1,0 +1,83 @@
+@use "../../../scss/abstracts/elements" as *;
+@use "../../../scss/abstracts/mixins" as *;
+@use "../../../scss/abstracts/variables" as *;
+
+.contact {
+  min-height: 100vh;
+
+  .wrapper {
+    display: flex;
+    @media screen and (max-width: 1050px) {
+      flex-direction: column-reverse;
+    }
+
+    .leftBlog {
+      position: relative;
+      width: 100%;
+      min-height: 100vh;
+      padding: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      @media screen and (max-width: 1500px) {
+        padding: 50px;
+      }
+      @media screen and (max-width: 1050px) {
+        width: 100%;
+        min-height: auto;
+      }
+
+      .content {
+        max-width: 765px;
+        width: 100%;
+        z-index: 9;
+
+        .form {
+          margin-block: 40px 60px;
+        }
+        .text {
+          @include text(20px, 400, 25px);
+          color: #E67FEF;
+          margin-bottom: 40px;
+        }
+      }
+    }
+
+    .rightBlog {
+      min-width: 387px;
+      background-color: $primaryColor;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      @media screen and (max-width: 1050px) {
+        transform: rotate(0deg);
+        min-width: auto;
+        margin: 50px;
+      }
+      @media screen and (max-width: 550px) {
+        transform: rotate(0deg);
+        margin: 30px 50px;
+      }
+
+      span {
+        font-family: $ArchivoBlack;
+        @include text(60px, 400, 65px);
+        letter-spacing: 6px;
+        transform: rotate(90deg);
+
+        span {
+          transform: rotate(-180deg);
+        }
+
+        @media screen and (max-width: 1050px) {
+          transform: rotate(0deg);
+          padding: 15px 0;
+        }
+        @media screen and (max-width: 550px) {
+          @include text(33px, 400, 35px);
+        }
+      }
+    }
+  }
+}
+

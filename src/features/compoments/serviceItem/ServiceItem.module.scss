@@ -1,0 +1,53 @@
+@use "../../../scss/abstracts/elements" as *;
+@use "../../../scss/abstracts/mixins" as *;
+@use "../../../scss/abstracts/variables" as *;
+
+.wrapper {
+  margin-top: 60px;
+
+  @media screen and (max-width: 1200px) {
+    margin: 40px -50px 0;
+    padding-inline: 50px;
+    overflow: scroll;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+      width: 0;
+      background-color: transparent;
+    }
+  }
+}
+
+.serviceItem {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 45px;
+  max-width: 380px;
+  min-width: 200px;
+  width: 100%;
+
+  @media screen and (max-width: 900px) {
+    gap: 20px;
+  }
+
+  .icon {
+    width: 95px;
+    height: 90px;
+    @media screen and (max-width: 900px) {
+      margin-bottom: 25px;
+      width: 75px;
+      height: 70px;
+    }
+    @media screen and (max-width: 500px) {
+      width: 60px;
+      height: 55px;
+    }
+  }
+
+  .text {
+    @include text(16px, 400, 30px)
+  }
+}
