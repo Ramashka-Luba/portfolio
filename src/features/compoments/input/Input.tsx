@@ -22,10 +22,8 @@ export const Input = ({label, type, name, onChange, isTextarea, errors}: Props) 
                 }
             </label>
 
-            {errors.name && <p className={s.error}>{errors.name}</p>}
+            {errors[name] && <p className={s.error}>{errors[name]}</p>}
         </>
-
-
 
     )
 }

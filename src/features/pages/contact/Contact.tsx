@@ -6,7 +6,7 @@ import {ContactParticles} from "../../compoments/contactParticles/ContactParticl
 import {useContactForm} from "../../../common/hooks/useContactForm";
 
 export const Contact = () => {
-    const {status, fieldErrors, clearFieldError, submitHandler} = useContactForm()
+    const {status, fieldErrors, clearFieldError, submitHandler, errorText} = useContactForm()
 
     return (
         <section className={s.contact} id="contact">
@@ -49,6 +49,7 @@ export const Contact = () => {
                             />
 
                             {status === 'sent' && <div className={s.text}>The message was sent successfully</div>}
+                            {status === 'error' && errorText && <div className={s.error}>{errorText}</div>}
 
                             <Button
                                 value={status === 'sending' ? 'SENDING...' : 'SEND MESSAGE'}

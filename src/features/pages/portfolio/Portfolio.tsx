@@ -20,6 +20,7 @@ export const Portfolio = () => {
                         style={{display: 'flex', gap: '30px'}}
                     >
                         <PortfolioItem/>
+
                     </Cascade>
                 </div>
             </div>

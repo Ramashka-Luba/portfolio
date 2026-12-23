@@ -33,6 +33,7 @@
       opacity: 0;
       transition: all 0.5s ease;
       @media screen and (max-width: 1350px) {
+        @include text(15px, 600, 20px);
         width: 220px;
         height: 190px;
         top: 25px;

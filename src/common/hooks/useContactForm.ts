@@ -63,7 +63,7 @@ export const useContactForm = () => {
         if (Object.keys(localErrors).length > 0) {
             setStatus('error')
             setFieldErrors(localErrors)
-            setErrorText('Check that the fields have been filled in correctly')
+            setErrorText('')
             return
         }
 
@@ -87,7 +87,12 @@ export const useContactForm = () => {
             if (!response.ok) {
                 setStatus('error')
                 setFieldErrors(data?.fieldErrors ?? {})
-                setErrorText(data?.error ?? `Server error (${response.status})`)
+
+                if (response.status >= 500) {
+                    setErrorText(data?.error ?? `Server error (${response.status})`)
+                } else {
+                    setErrorText('')
+                }
                 return
             }
 

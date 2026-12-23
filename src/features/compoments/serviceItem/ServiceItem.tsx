@@ -55,7 +55,7 @@ export const ServiceItem = () => {
                 style={{display: 'flex', gap: '30px', alignItems: 'start', justifyContent: 'space-between'}}
             >
                 {services.map(service => (
-                    <div className={s.serviceItem}>
+                    <div key={service.id} className={s.serviceItem}>
                         <img className={s.icon} src={service.src} alt={service.alt}/>
                         <p className={s.text}>{service.text}</p>
                     </div>
